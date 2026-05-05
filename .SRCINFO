@@ -1,0 +1,17 @@
+pkgbase = xray-core-bin
+	pkgdesc = XTLS/Xray-core. Xray, Penetrates Everything. Also the best v2ray-core. Where the magic happens. An open platform for various uses.
+	pkgver = 26.5.3
+	pkgrel = 1
+	url = https://github.com/XTLS/Xray-core
+	arch = x86_64
+	arch = aarch64
+	license = MPL-2.0
+	depends = coreutils
+	conflicts = xray-core
+	backup = etc/xray/
+	source_x86_64 = https://github.com/XTLS/Xray-core/releases/download/v26.5.3/Xray-linux-64.zip
+	b2sums_x86_64 = 1b7afef8e5677f06801344b8c1ba61c3694eb1f36e5b922546bdbca20d37a291bbd355496abb6d12e4381aad364fb88145751dec3ec3c752cc84bf257c2c90a9
+	source_aarch64 = https://github.com/XTLS/Xray-core/releases/download/v26.5.3/Xray-linux-arm64-v8a.zip
+	b2sums_aarch64 = 70993735801740f027676960ee5eb37e7a3f01bc91a0a191cc1b9a0328c1167c315c444f80b49feecddacb99af88ae724af949e31de8fb23b112e90639f9a200
+
+pkgname = xray-core-bin
