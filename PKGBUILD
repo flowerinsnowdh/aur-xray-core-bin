@@ -16,7 +16,7 @@
 # along with this program.  If not, see <https://www.gnu.org/licenses/>.
 
 pkgname='xray-core-bin'
-pkgver='26.5.9'
+pkgver='26.6.1'
 pkgrel='1'
 pkgdesc='XTLS/Xray-core. Xray, Penetrates Everything. Also the best v2ray-core. Where the magic happens. An open platform for various uses.'
 arch=(
@@ -46,10 +46,10 @@ source_aarch64=(
     "https://github.com/XTLS/Xray-core/releases/download/v${pkgver}/Xray-linux-arm64-v8a.zip"
 )
 b2sums_x86_64=(
-    '17afde191b19828a753f0159b89aa436e16572713e16a9715a3c230ea8051db5e7c4ff1a50edc0120fb89cdb4e031fed25a21969c943a0e6bcfeae397cc55a55'
+    'daf8540e7ef035d5d93ed66e3fcbc24bb24916687b1986ce48b353515f3065c30fe99f47f6d0aacf41ff8311c99317a8840c09e2919c5545af2e46d7293852d1'
 )
 b2sums_aarch64=(
-    'b112a91bf62741bc27f95bd5cbb389f2f129df9ed495b9dfd65b52f4fc81284e293dce75b0fb688732371e96160890ee47de385e5135a313cba70df0d6ec81dc'
+    '4c7fe2aeca045bc3318ca1b4c70aac4f4ee3144fe2e4e2c5ccfb73185ff214e20a16e07dc6a49717925a184fa0dea7d8bbe3e1ffee9535c3f3d97bffe2a80c6d'
 )
 package() {
     install -Dm755 -t "${pkgdir}"/usr/lib/xray-core/ "${srcdir}"/xray && \
